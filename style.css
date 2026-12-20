@@ -117,7 +117,7 @@ img { max-width: 100%; display: block; }
 }
 
 .stats {
-  display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1rem;
   margin-top: 3.5rem;
 }
 .stat {
@@ -241,7 +241,6 @@ footer { text-align: center; padding: 1.6rem; color: var(--suave); font-size: .9
   .hero-grid { grid-template-columns: 1fr; text-align: left; }
   .hero-foto { order: -1; }
   .hero-foto img { width: 220px; }
-  .stats { grid-template-columns: repeat(2, 1fr); }
   .skills, .venta { grid-template-columns: 1fr; }
 }
 @media (max-width: 480px) {
@@ -253,3 +252,13 @@ footer { text-align: center; padding: 1.6rem; color: var(--suave); font-size: .9
   * { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* ---------- Galería de eventos ---------- */
+.galeria { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.2rem; }
+.foto { background: var(--fondo-2); border: 1px solid var(--borde); border-radius: var(--radio); overflow: hidden; box-shadow: var(--sombra); }
+.foto img, .foto-img { width: 100%; aspect-ratio: 4/5; object-fit: cover; }
+.foto-img { display: grid; place-items: center; font-size: 2.6rem; color: var(--acento);
+  background: linear-gradient(160deg, #efe2d3, #e3cdb6); }
+.foto figcaption { padding: 1rem 1.2rem; }
+.foto figcaption strong { display: block; font-family: "DM Serif Display", serif; font-weight: 400; font-size: 1.2rem; }
+.foto figcaption span { color: var(--suave); font-size: .9rem; }

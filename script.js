@@ -43,7 +43,7 @@ const observer = new IntersectionObserver(
 
 function observarElementos() {
   document
-    .querySelectorAll(".panel:not([hidden]) .item, .panel:not([hidden]) .card, .panel:not([hidden]) .skill-grupo, .stat")
+    .querySelectorAll(".panel:not([hidden]) .item, .panel:not([hidden]) .card, .panel:not([hidden]) .skill-grupo, .panel:not([hidden]) .foto, .stat")
     .forEach((el) => {
       if (!el.classList.contains("reveal")) {
         el.classList.add("reveal");
