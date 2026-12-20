@@ -1,47 +1,57 @@
-// Selecciona todas las tarjetas de proyectos
-const proyectos = document.querySelectorAll(".proyecto");
+// ===== Pestañas: Tecnología / Eventos y detalles =====
+const tabs = document.querySelectorAll(".tab");
+const paneles = document.querySelectorAll(".panel");
 
-// Función para revisar si el elemento está en pantalla
-function revisarScroll() {
-  const triggerBottom = window.innerHeight * 0.85;
+function mostrarPestana(id, actualizarUrl = true) {
+  if (!document.getElementById(id)) id = "tecnologia";
 
-  proyectos.forEach((proyecto) => {
-    const proyectoTop = proyecto.getBoundingClientRect().top;
-
-    if (proyectoTop < triggerBottom) {
-      proyecto.classList.add("show");
-    }
+  tabs.forEach((tab) => {
+    tab.setAttribute("aria-selected", tab.dataset.target === id ? "true" : "false");
   });
+  paneles.forEach((panel) => {
+    panel.hidden = panel.id !== id;
+  });
+
+  // Cambia los colores de la página
+  document.body.dataset.tab = id;
+
+  // Permite compartir un enlace directo: .../portafolio/#eventos
+  if (actualizarUrl) history.replaceState(null, "", "#" + id);
+
+  observarElementos();
 }
 
-// Escuchar el scroll
-window.addEventListener("scroll", revisarScroll);
-
-// Ejecutar al cargar la página
-window.addEventListener("load", revisarScroll);
-
-// Seleccionamos todas las secciones con fade-in
-const faders = document.querySelectorAll(".fade-in");
-
-const appearOptions = {
-  threshold: 0.2, // porcentaje visible
-  rootMargin: "0px 0px -50px 0px",
-};
-
-const appearOnScroll = new IntersectionObserver(function (
-  entries,
-  appearOnScroll
-) {
-  entries.forEach((entry) => {
-    if (!entry.isIntersecting) return;
-    entry.target.classList.add("show");
-    appearOnScroll.unobserve(entry.target); // animar solo una vez
+tabs.forEach((tab) => {
+  tab.addEventListener("click", () => {
+    mostrarPestana(tab.dataset.target);
+    document.querySelector(".tabs-wrap").scrollIntoView({ behavior: "smooth" });
   });
-},
-appearOptions);
-
-faders.forEach((fader) => {
-  appearOnScroll.observe(fader);
 });
 
+// ===== Animación suave al aparecer en pantalla =====
+const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+        observer.unobserve(entry.target);
+      }
+    });
+  },
+  { threshold: 0.12 }
+);
 
+function observarElementos() {
+  document
+    .querySelectorAll(".panel:not([hidden]) .item, .panel:not([hidden]) .card, .panel:not([hidden]) .skill-grupo, .stat")
+    .forEach((el) => {
+      if (!el.classList.contains("reveal")) {
+        el.classList.add("reveal");
+        observer.observe(el);
+      }
+    });
+}
+
+// Al cargar: abre la pestaña que venga en el enlace (#eventos) o Tecnología
+const inicial = location.hash.replace("#", "") || "tecnologia";
+mostrarPestana(inicial, location.hash !== "");

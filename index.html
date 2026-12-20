@@ -1,374 +1,401 @@
 <!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Portafolio - Natalia Alcon Salgado</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  </head>
-  <body>
-    <!-- HEADER -->
-    <header class="fade-in">
-      <div class="container header-content">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Natalia Alcón Salgado · Portafolio</title>
+  <meta name="description" content="Portafolio de Natalia Alcón Salgado: desarrolladora web y organizadora de eventos y detalles hechos a mano.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-tab="tecnologia">
 
-        <h1>Hola, soy Natalia Alcon Salgado</h1>
-        <p>Desarrolladora Web Frontend | Apasionada por crear experiencias
-          digitales</p>
-        <a href="#proyectos" class="btn">Ver mis proyectos</a>
-      </div>
-    </header>
-
-    <section id="resumen" class="fade-in">
-      <div class="container resumen-container">
-
-        <!-- COLUMNA IZQUIERDA: FOTO + PÁRRAFO -->
-        <div class="resumen-texto-foto">
-          <div class="resumen-foto">
-            <img src="img/foto-natalia.jpg" alt="Natalia Alcon Salgado">
-          </div>
-
-          <!-- BOTONES DEBAJO DE LA FOTO -->
-          <div class="botones-foto">
-            <a
-              href="mailto:nata.alsal@gmail.com?subject=Contacto desde portafolio"
-              class="btn-foto">
-              <i class="fas fa-envelope"></i> Enviar Email
-            </a>
-            <a href="docs/Curriculum Natalia.pdf" download class="btn-foto">
-              <i class="fas fa-file-download"></i> Descargar CV
-            </a>
-          </div>
-
-          <p>
-            Soy desarrolladora web frontend con disponibilidad inmediata,
-            enfocada en crear experiencias digitales atractivas y funcionales.
-          </p>
-        </div>
-
-        <!-- COLUMNA DERECHA: TARJETAS RESUMEN -->
-        <div class="resumen-cards-wrapper">
-          <div class="resumen-grid">
-            <div class="resumen-card">
-              <div class="resumen-icon"><i class="fas fa-clock"></i></div>
-              <h4>Disponibilidad</h4>
-              <p>Inmediata</p>
-            </div>
-            <div class="resumen-card">
-              <div class="resumen-icon"><i
-                  class="fas fa-map-marker-alt"></i></div>
-              <h4>Ubicación</h4>
-              <p>Madrid, España 🇪🇸</p>
-            </div>
-            <div class="resumen-card">
-              <div class="resumen-icon"><i class="fas fa-laptop-code"></i></div>
-              <h4>Enfoque</h4>
-              <p>Frontend Web Development</p>
-            </div>
-            <div class="resumen-card">
-              <div class="resumen-icon"><i class="fas fa-language"></i></div>
-              <h4>Idiomas</h4>
-              <p>Español & Inglés</p>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- TECNOLOGÍAS -->
-    <section id="tecnologias" class="fade-in">
-      <div class="container">
-        <h2>Tecnologías y Herramientas</h2>
-        <p>Estas son las tecnologías que utilizo para crear experiencias web
-          increíbles:</p>
-
-        <div class="tecnologias-grid">
-          <div class="tech-card">
-            <i class="fab fa-html5"></i>
-            <span>HTML5</span>
-          </div>
-          <div class="tech-card">
-            <i class="fab fa-css3-alt"></i>
-            <span>CSS3</span>
-          </div>
-          <div class="tech-card">
-            <i class="fab fa-js-square"></i>
-            <span>JavaScript</span>
-          </div>
-          <div class="tech-card">
-            <i class="fab fa-php"></i>
-            <span>PHP 8</span>
-          </div>
-          <div class="tech-card">
-            <i class="fab fa-java"></i>
-            <span>Java</span>
-          </div>
-          <div class="tech-card">
-            <i class="fas fa-database"></i>
-            <span>SQL</span>
-          </div>
-          <div class="tech-card">
-            <i class="fab fa-bootstrap"></i>
-            <span>Bootstrap</span>
-          </div>
-          <div class="tech-card">
-            <svg class="flexygo-icon" xmlns="http://www.w3.org/2000/svg"
-              viewBox="0 0 100 100">
-              <circle cx="50" cy="50" r="45" fill="#FF6B6B" />
-              <text x="50%" y="55%" text-anchor="middle" fill="white"
-                font-size="20" font-family="Arial, sans-serif"
-                font-weight="bold">FL</text>
-            </svg>
-            <span>Flexygo</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROYECTOS -->
-    <section id="proyectos" class="fade-in">
-      <div class="container">
-        <h2>PROYECTOS</h2>
-
-        <div class="proyectos-grid">
-          <!-- Proyecto 1 -->
-          <div class="proyecto fade-in">
-            <!-- Logo pequeño -->
-            <!--<img src="img/recetas-logo.png" alt="Proyecto Recetas"
-              class="proyecto-logo">-->
-
-            <h3>Proyecto Recetas</h3>
-            <p>Una página web interactiva de recetas para explorar y compartir
-              tus platos favoritos.</p>
-
-            <!-- Tecnologías -->
-            <div class="tech-tags">
-              <span>HTML5</span>
-              <span>CSS3</span>
-              <span>JavaScript</span>
-              <span>Bootstrap</span>
-            </div>
-
-            <a href="https://github.com/Natalia-Alcon-Salgado/recetas.git"
-              target="_blank" class="btn">Ver código</a>
-            <img src="img/github-icon.png" alt="GitHub" class="icono-github">
-            <!--<a href="https://natalia-alcon-salgado.github.io/FlexygoProyectos/"
-              target="_blank" class="btn">Ver Demo</a>-->
-          </div>
-        </div>
-
-        <!-- Proyecto 2 -->
-        <div class="proyecto fade-in">
-          <!-- <img src="img/tfg-logo.png" alt="TFG" class="proyecto-logo"> -->
-
-          <h3>TFG</h3>
-          <p>Proyecto final de DAW: página web para valorar y comentar
-            películas, con sistema de puntuaciones y filtros.</p>
-
-          <div class="tech-tags">
-            <span>HTML5</span>
-            <span>CSS3</span>
-            <span>JavaScript</span>
-            <span>PHP</span>
-            <span>MySQL</span>
-          </div>
-
-          <a href="https://github.com/Natalia-Alcon-Salgado/proyectoTFG.git"
-            target="_blank" class="btn">Ver código</a>
-          <img src="img/github-icon.png" alt="GitHub" class="icono-github">
-          <!--<a href="https://natalia-alcon-salgado.github.io/FlexygoProyectos/"
-              target="_blank" class="btn">Ver Demo</a>-->
-        </div>
-
-        <!-- Proyecto 3-->
-        <!-- Proyecto Flexygo -->
-        <div class="proyecto fade-in">
-          <!-- Logo Flexygo -->
-          <svg class="proyecto-logo" xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 100 100">
-            <circle cx="50" cy="50" r="45" fill="#FF6B6B" />
-            <text x="50%" y="55%" text-anchor="middle" fill="white"
-              font-size="20" font-family="Arial, sans-serif"
-              font-weight="bold">Flexygo</text>
-          </svg>
-
-          <h3>FlexygoProyectos</h3>
-          <p>Proyecto realizado con Flexygo, mostrando funcionalidades de
-            gestión de aplicaciones.</p>
-
-          <!-- Tecnologías -->
-          <div class="tech-tags">
-            <span>Flexygo</span>
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-          </div>
-
-          <!-- Botones -->
-          <div class="project-links">
-            <a
-              href="https://github.com/Natalia-Alcon-Salgado/FlexygoProyectos"
-              target="_blank" class="btn">Ver Código</a>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- POWER BI -->
-    <section id="powerbi" class="fade-in">
-      <div class="container">
-        <h2 style="text-align: center;">POWER BI</h2>
-        <p>
-          Estoy aprendiendo a utilizar Power BI para crear dashboards
-          interactivos
-          que transforman datos en información visual clara y útil.
-          Aquí muestro algunos ejemplos iniciales de mi trabajo y mi proceso de
-          aprendizaje.
+  <!-- ============ CABECERA GENERAL ============ -->
+  <header class="hero">
+    <div class="container hero-grid">
+      <div class="hero-texto">
+        <p class="hero-saludo">Hola, soy</p>
+        <h1>Natalia <em>Alcón Salgado</em></h1>
+        <p class="hero-roles">
+          <span>Desarrolladora web</span>
+          <span>Organizadora de eventos</span>
+          <span>Emprendedora</span>
         </p>
+        <p class="hero-intro">
+          Técnica Superior en Desarrollo de Aplicaciones Web con 2 años de experiencia en empresa.
+          Me apasiona organizar eventos y crear detalles hechos a mano: lo hago con mi estudio
+          <strong>Mimu Studio</strong> y llevo más de 10 años vendiendo moda online con
+          <strong>Tikitrade</strong>. Organizada, resolutiva y con muchas ganas de aprender.
+        </p>
+        <div class="hero-botones">
+          <a href="mailto:nata.alsal@gmail.com?subject=Contacto desde tu portafolio" class="btn btn-principal">
+            <i class="fas fa-envelope"></i> Escríbeme
+          </a>
+          <a href="docs/CV-Natalia-Alcon.pdf" target="_blank" class="btn btn-secundario">
+            <i class="fas fa-file-arrow-down"></i> Descargar CV
+          </a>
+        </div>
+        <ul class="hero-datos">
+          <li><i class="fas fa-location-dot"></i> Madrid, España</li>
+          <li><i class="fas fa-clock"></i> Disponibilidad inmediata</li>
+          <li><i class="fas fa-language"></i> Español nativo · Inglés B1</li>
+          <li><i class="fas fa-car"></i> Carné B</li>
+        </ul>
+      </div>
 
-        <div class="proyectos-grid">
-          <!-- DASHBOARD 1 -->
-          <div class="proyecto fade-in">
-            <img
-              src="https://natalia-alcon-salgado.github.io/portafolio/img/dashboard1.png"
-              alt="Dashboard Power BI" class="proyecto-logo">
+      <div class="hero-foto">
+        <img src="img/foto-natalia.jpg" alt="Natalia Alcón Salgado">
+      </div>
+    </div>
 
-            <h3>Dashboard de Ventas Adventure Works</h3>
-            <p>
-              Este dashboard combina distintos tipos de visualizaciones para
-              analizar ventas, margen de beneficio y cantidad por categoría.
-              Incluye segmentadores interactivos por año y región.
-            </p>
-            <div class="tech-tags">
-              <span>Power BI</span>
-              <span>DAX</span>
-              <span>Data Visualization</span>
-            </div>
+    <div class="container stats">
+      <div class="stat"><strong>2 años</strong><span>como desarrolladora y soporte técnico</span></div>
+      <div class="stat"><strong>+10 años</strong><span>vendiendo moda online</span></div>
+      <div class="stat"><strong>+370</strong><span>valoraciones en Vinted y Wallapop</span></div>
+      <div class="stat"><strong>2 marcas</strong><span>propias: Tikitrade y Mimu Studio</span></div>
+    </div>
+  </header>
+
+  <!-- ============ SELECTOR DE PESTAÑAS ============ -->
+  <nav class="tabs-wrap" aria-label="Secciones del portafolio">
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" data-target="tecnologia" aria-selected="true">
+        <i class="fas fa-laptop-code"></i> Tecnología
+      </button>
+      <button class="tab" role="tab" data-target="eventos" aria-selected="false">
+        <i class="fas fa-gift"></i> Eventos y detalles
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- =====================================================
+         PESTAÑA 1 · TECNOLOGÍA
+    ====================================================== -->
+    <div class="panel" id="tecnologia" role="tabpanel">
+
+      <section class="container seccion">
+        <h2>Sobre mí como desarrolladora</h2>
+        <p class="lead">
+          He trabajado desarrollando y manteniendo aplicaciones web, dando soporte técnico a usuarios
+          y formando a clientes. Me interesan especialmente el <strong>Business Intelligence</strong>,
+          el análisis de datos y la automatización de procesos.
+        </p>
+      </section>
+
+      <section class="container seccion">
+        <h2>Experiencia</h2>
+        <div class="timeline">
+          <article class="item">
+            <span class="fecha">09/2024 – 11/2026</span>
+            <h3>Desarrolladora web y soporte técnico</h3>
+            <p class="empresa">CIA-DSP 2000 · Ahora ONE</p>
+            <ul>
+              <li>Desarrollo y mantenimiento de aplicaciones internas con <strong>Flexygo</strong>, colaborando en desarrollos con <strong>Java</strong> y tareas de bases de datos (<strong>SQL</strong>).</li>
+              <li>Soporte técnico a usuarios: recepción, análisis y resolución de incidencias funcionales y técnicas.</li>
+              <li>Seguimiento de clientes del CRM, informando del estado de cada incidencia hasta su resolución.</li>
+              <li>Formaciones a usuarios y apoyo funcional sobre el uso de la plataforma.</li>
+              <li>Apoyo inicial en <strong>Power BI</strong> para visualización de datos.</li>
+            </ul>
+          </article>
+          <article class="item">
+            <span class="fecha">04/2024 – 05/2024</span>
+            <h3>Prácticas de FP Superior DAW</h3>
+            <p class="empresa">CIA-DSP 2000</p>
+            <ul>
+              <li>Desarrollo y mantenimiento de aplicaciones con Flexygo.</li>
+              <li>Colaboración en desarrollos en Java y tareas de bases de datos.</li>
+            </ul>
+          </article>
+          <article class="item">
+            <span class="fecha">Verano 2023</span>
+            <h3>Coordinadora de campamento de informática</h3>
+            <p class="empresa">Play Code Academy · Universidad de Alcalá de Henares</p>
+            <ul>
+              <li>Gestión del equipo de monitores y planificación de actividades.</li>
+              <li>Supervisión y apoyo en talleres de robótica e informática para niños de todas las edades.</li>
+            </ul>
+          </article>
+          <article class="item">
+            <span class="fecha">04/2023 – 11/2023</span>
+            <h3>Profesora de programación y robótica</h3>
+            <p class="empresa">Play Code Academy · Extraescolares</p>
+            <ul>
+              <li>Clases para niños de 2.º y 3.º de primaria con Scratch, Tinkercad, Lego WeDo, Micro:bit y Edison.</li>
+              <li>Talleres adaptados a distintos niveles educativos.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="container seccion">
+        <h2>Tecnologías y herramientas</h2>
+        <div class="skills">
+          <div class="skill-grupo">
+            <h4>Lenguajes</h4>
+            <div class="chips"><span><i class="fab fa-html5"></i> HTML5</span><span><i class="fab fa-css3-alt"></i> CSS3</span><span><i class="fab fa-js"></i> JavaScript</span><span><i class="fab fa-java"></i> Java</span><span><i class="fab fa-php"></i> PHP</span><span><i class="fas fa-database"></i> SQL</span></div>
           </div>
-
-          <!-- DASHBOARD 2 -->
-          <div class="proyecto fade-in">
-            <img
-              src="https://natalia-alcon-salgado.github.io/portafolio/img/dashboard2.png"
-              alt="Dashboard Power BI" class="proyecto-logo">
-
-            <h3>Dashboard de Ventas con Logo Propio</h3>
-            <p>
-              Dashboard desarrollado en Power BI para visualizar el informe
-              mensual de ventas correspondiente a agosto de 2025. Incluye
-              análisis por categorías de productos, ciudades y clientes, junto
-              con tendencias anuales. Se integran visualizaciones interactivas
-              como gráficos de pastel, líneas y barras, permitiendo explorar
-              fácilmente los datos por fechas, ciudad y categoría. También se
-              incorporó un logo personalizado como parte del branding del
-              proyecto.
-            </p>
-            <div class="tech-tags">
-              <span>Power BI</span>
-              <span>DAX</span>
-              <span>Data Visualization</span>
-            </div>
+          <div class="skill-grupo">
+            <h4>Frameworks y entornos</h4>
+            <div class="chips"><span>Flexygo</span><span><i class="fab fa-angular"></i> Angular</span><span>jQuery</span><span><i class="fab fa-bootstrap"></i> Bootstrap</span></div>
           </div>
-          <!-- DASHBOARD 3 -->
-          <div class="proyecto fade-in">
-            <img
-              src="https://natalia-alcon-salgado.github.io/portafolio/img/dashboard3.png"
-              alt="Dashboard Power BI" class="proyecto-logo">
+          <div class="skill-grupo">
+            <h4>Bases de datos y datos</h4>
+            <div class="chips"><span>SQL Server</span><span>MySQL</span><span><i class="fas fa-chart-column"></i> Power BI</span><span>Excel</span></div>
+          </div>
+          <div class="skill-grupo">
+            <h4>Otros</h4>
+            <div class="chips"><span><i class="fab fa-git-alt"></i> Git</span><span>CRM Ahora ONE</span><span>Wix</span><span>Canva</span><span>IA generativa</span><span>Impresión 3D</span></div>
+          </div>
+        </div>
+      </section>
 
-            <h3>Dashboard Financiero de Ingresos vs Gastos</h3>
-            <p>
-              Dashboard interactivo en Power BI orientado al análisis financiero
-              de ingresos y gastos. Visualiza comparativamente los conceptos
-              financieros mediante gráficos de barras apiladas y segmentadores
-              por año, mes, empresa, línea de negocio y tipo de concepto.
-              Permite identificar rápidamente los rubros con mayor peso y la
-              diferencia total entre ingresos y gastos, facilitando la toma de
-              decisiones estratégicas.
-            </p>
-            <div class="tech-tags">
-              <span>Power BI</span>
-              <span>DAX</span>
-              <span>Data Analysis</span>
-              <span>Finanzas</span>
+      <section class="container seccion">
+        <h2>Proyectos</h2>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icono"><i class="fas fa-envelope-open-text"></i></div>
+            <h3>Invitaciones digitales · Mimu Studio</h3>
+            <p>Aplicación web que estoy desarrollando para crear invitaciones digitales para bodas y eventos.</p>
+            <div class="tags"><span>TypeScript</span><span>Cloudflare Workers</span></div>
+            <div class="card-links">
+              <a href="https://mimu-studio.mimu-studiocreativo.workers.dev/" target="_blank" class="btn btn-mini"><i class="fas fa-eye"></i> Ver demo</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-icono"><i class="fas fa-film"></i></div>
+            <h3>TFG · Web de películas</h3>
+            <p>Proyecto final de DAW: web para valorar y comentar películas, con sistema de puntuaciones y filtros.</p>
+            <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PHP</span><span>MySQL</span></div>
+            <div class="card-links">
+              <a href="https://github.com/Natalia-Alcon-Salgado/proyectoTFG" target="_blank" class="btn btn-mini"><i class="fab fa-github"></i> Código</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-icono"><i class="fas fa-utensils"></i></div>
+            <h3>Proyecto Recetas</h3>
+            <p>Aplicación de recetas para explorar y compartir platos favoritos.</p>
+            <div class="tags"><span>Java</span></div>
+            <div class="card-links">
+              <a href="https://github.com/Natalia-Alcon-Salgado/recetas" target="_blank" class="btn btn-mini"><i class="fab fa-github"></i> Código</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-icono"><i class="fas fa-cubes"></i></div>
+            <h3>Proyectos Flexygo</h3>
+            <p>Proyecto realizado con Flexygo, mostrando funcionalidades de gestión de aplicaciones.</p>
+            <div class="tags"><span>Flexygo</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <div class="card-links">
+              <a href="https://github.com/Natalia-Alcon-Salgado/FlexygoProyectos" target="_blank" class="btn btn-mini"><i class="fab fa-github"></i> Código</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-icono"><i class="fas fa-store"></i></div>
+            <h3>Tienda online Tikitrade</h3>
+            <p>Tienda de moda second hand creada y gestionada por mí: catálogo, formularios, códigos de descuento y email de bienvenida.</p>
+            <div class="tags"><span>Wix</span><span>E-commerce</span></div>
+            <div class="card-links">
+              <a href="https://www.tikitrade.shop/" target="_blank" class="btn btn-mini"><i class="fas fa-arrow-up-right-from-square"></i> Ver web</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="container seccion">
+        <h2>Power BI</h2>
+        <p class="lead">Dashboards interactivos que convierten datos en información visual clara y útil.</p>
+        <div class="cards">
+          <article class="card card-img">
+            <img src="img/dashboard1.png" alt="Dashboard de ventas Adventure Works">
+            <h3>Ventas Adventure Works</h3>
+            <p>Ventas, margen de beneficio y cantidad por categoría, con segmentadores por año y región.</p>
+            <div class="tags"><span>Power BI</span><span>DAX</span></div>
+          </article>
+          <article class="card card-img">
+            <img src="img/dashboard2.png" alt="Dashboard de ventas con logo propio">
+            <h3>Informe mensual de ventas</h3>
+            <p>Análisis por categorías, ciudades y clientes con tendencias anuales y logo propio.</p>
+            <div class="tags"><span>Power BI</span><span>DAX</span></div>
+          </article>
+          <article class="card card-img">
+            <img src="img/dashboard3.png" alt="Dashboard financiero de ingresos y gastos">
+            <h3>Ingresos vs gastos</h3>
+            <p>Análisis financiero con barras apiladas y filtros por año, mes, empresa y línea de negocio.</p>
+            <div class="tags"><span>Power BI</span><span>Finanzas</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="container seccion">
+        <h2>Formación y certificados</h2>
+        <div class="cards cards-peq">
+          <article class="card">
+            <div class="card-icono"><i class="fas fa-graduation-cap"></i></div>
+            <h3>CFGS Desarrollo de Aplicaciones Web</h3>
+            <p>IES Rey Fernando VI · 2022 – 2024</p>
+          </article>
+          <article class="card">
+            <div class="card-icono"><i class="fas fa-chart-pie"></i></div>
+            <h3>Curso de Power BI</h3>
+            <p>The Valley · 2025</p>
+            <div class="card-links"><a href="docs/Certificado Valley PB.pdf" target="_blank" class="btn btn-mini">Ver certificado</a></div>
+          </article>
+          <article class="card">
+            <div class="card-icono"><i class="fab fa-css3-alt"></i></div>
+            <h3>Certificación CSS3</h3>
+            <p>Formación online</p>
+            <div class="card-links"><a href="docs/certificadoSantander.pdf" target="_blank" class="btn btn-mini">Ver certificado</a></div>
+          </article>
+          <article class="card">
+            <div class="card-icono"><i class="fas fa-book"></i></div>
+            <h3>Bachillerato de Ciencias de la Salud</h3>
+            <p>IES Vega del Jarama · 2017 – 2020</p>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <!-- =====================================================
+         PESTAÑA 2 · EVENTOS Y DETALLES
+    ====================================================== -->
+    <div class="panel" id="eventos" role="tabpanel" hidden>
+
+      <section class="container seccion">
+        <h2>Organizar, decorar y crear con las manos</h2>
+        <p class="lead">
+          Me encanta organizar eventos y cuidar cada detalle: desde la decoración hasta el regalo
+          que se lleva cada invitado. Lo hago desde <strong>Mimu Studio</strong>, mi estudio de detalles
+          hechos a mano para bodas y celebraciones, y lo he puesto en práctica organizando baby showers
+          y coordinando campamentos con niños de todas las edades.
+        </p>
+      </section>
+
+      <section class="container seccion">
+        <h2>Experiencia</h2>
+        <div class="timeline">
+          <article class="item">
+            <span class="fecha">2026 – Actualidad</span>
+            <h3>Fundadora de Mimu Studio</h3>
+            <p class="empresa">Detalles para bodas y eventos · @mimu.studiocreativo</p>
+            <ul>
+              <li>Diseño y elaboración a mano de jabones decorativos, conos para el arroz y regalos personalizados.</li>
+              <li>Encargos a medida: presupuestos, señal, plazos y entrega o envío.</li>
+              <li>Catálogo, precios y presentación de productos (packaging y etiquetas).</li>
+              <li>Identidad visual de la marca y gestión de redes: calendario, campañas de lanzamiento y catálogo.</li>
+              <li>Colaboración con la wedding planner <strong>Casi Primavera</strong>.</li>
+            </ul>
+          </article>
+          <article class="item">
+            <span class="fecha">2025 – 2026</span>
+            <h3>Organización de baby showers</h3>
+            <p class="empresa">Eventos privados</p>
+            <ul>
+              <li>Organización de varios baby showers, encargándome de los detalles y la decoración.</li>
+            </ul>
+          </article>
+          <article class="item">
+            <span class="fecha">Verano 2024</span>
+            <h3>Monitora de campamento infantil</h3>
+            <p class="empresa">Servicios Profesionales Sociales</p>
+            <ul>
+              <li>Organización y dinamización de actividades lúdicas, deportivas y educativas.</li>
+              <li>Supervisión de grupos en excursiones, talleres y descansos.</li>
+            </ul>
+          </article>
+          <article class="item">
+            <span class="fecha">Verano 2023</span>
+            <h3>Coordinadora de campamento</h3>
+            <p class="empresa">Play Code Academy · Universidad de Alcalá de Henares</p>
+            <ul>
+              <li>Gestión del equipo de monitores y planificación de actividades para niños de todas las edades.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="container seccion">
+        <h2>Mis proyectos</h2>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icono"><i class="fas fa-spa"></i></div>
+            <h3>Mimu Studio · Web de la marca</h3>
+            <p>Escaparate de los detalles hechos a mano para bodas y eventos.</p>
+            <div class="card-links">
+              <a href="https://headless-kxwqleakpru-conmusa-1407.wix-site-host.com/" target="_blank" class="btn btn-mini"><i class="fas fa-arrow-up-right-from-square"></i> Ver web</a>
+              <a href="https://www.instagram.com/mimu.studiocreativo/" target="_blank" class="btn btn-mini"><i class="fab fa-instagram"></i> Instagram</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-icono"><i class="fas fa-envelope-open-text"></i></div>
+            <h3>Invitaciones digitales</h3>
+            <p>Herramienta propia, en desarrollo, para diseñar invitaciones digitales de boda y eventos.</p>
+            <div class="card-links">
+              <a href="https://mimu-studio.mimu-studiocreativo.workers.dev/" target="_blank" class="btn btn-mini"><i class="fas fa-eye"></i> Ver demo</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-icono"><i class="fas fa-book-open"></i></div>
+            <h3>Calma y Canela</h3>
+            <p>Libro de Navidad para organizar, regalar y recordar. Escrito, maquetado y publicado por mí en Amazon KDP (tapa blanda).</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="container seccion">
+        <h2>Venta online y atención al cliente</h2>
+        <div class="venta">
+          <article class="card card-ancha">
+            <div class="card-icono"><i class="fas fa-shirt"></i></div>
+            <h3>Tikitrade · Moda second hand</h3>
+            <p>Mi tienda online propia: selección y fotografía de prendas, fichas de producto, pedidos y envíos (Correos, InPost, Seur/GLS/MRW), devoluciones y campañas en Instagram y TikTok, como Black Friday o un reto de 100 € en un mes (conseguido).</p>
+            <div class="card-links">
+              <a href="https://www.tikitrade.shop/" target="_blank" class="btn btn-mini"><i class="fas fa-arrow-up-right-from-square"></i> tikitrade.shop</a>
+              <a href="https://www.instagram.com/tikitrade.shop/" target="_blank" class="btn btn-mini"><i class="fab fa-instagram"></i> @tikitrade.shop</a>
+            </div>
+          </article>
+          <div class="valoraciones">
+            <p class="val-titulo">Más de 10 años vendiendo en Vinted y Wallapop</p>
+            <div class="val-grid">
+              <div class="val"><strong>227</strong><span>valoraciones en Wallapop</span><em>★ 5,0</em></div>
+              <div class="val"><strong>151</strong><span>valoraciones en Vinted</span><em>★ 4,9</em></div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- SECCIÓN CERTIFICACIONES -->
-    <section id="certificaciones" class="fade-in">
-      <div class="container">
-        <h2>Certificaciones</h2>
-        <p>Estas son algunas de mis certificaciones en desarrollo web y
-          tecnologías relacionadas:</p>
-
-        <div class="cert-grid">
-          <!-- Certificado 1 -->
-          <div class="cert-card">
-            <img src="img/pdf-icon.png" alt="PDF Certificado">
-            <h4>Certificación Power BI</h4>
-            <p>Valley PB</p>
-            <a href="docs/Certificado Valley PB.pdf" target="_blank"
-              class="btn">Ver certificado</a>
-          </div>
-
-          <!-- Certificado 2 -->
-          <div class="cert-card">
-            <img src="img/pdf-icon.png" alt="PDF Certificado">
-            <h4>Certificación CSS3</h4>
-            <p>FreeCodeCamp</p>
-            <a href="docs/certificadoSantander.pdf" target="_blank"
-              class="btn">Ver certificado</a>
-          </div>
-
+      <section class="container seccion">
+        <h2>Cursos</h2>
+        <div class="cards cards-peq">
+          <article class="card">
+            <div class="card-icono"><i class="fas fa-children"></i></div>
+            <h3>Prevención de Riesgos en Puestos de Monitor/a y Animación Sociocultural</h3>
+          </article>
         </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ============ CONTACTO (GENERAL) ============ -->
+  <section class="contacto" id="contacto">
+    <div class="container">
+      <h2>¿Hablamos?</h2>
+      <p>Estoy disponible para nuevos proyectos y oportunidades.</p>
+      <div class="contacto-links">
+        <a href="mailto:nata.alsal@gmail.com?subject=Contacto desde tu portafolio"><i class="fas fa-envelope"></i> nata.alsal@gmail.com</a>
+        <a href="https://www.linkedin.com/in/natalia-alcon-salgado-5a9563301" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <a href="https://github.com/Natalia-Alcon-Salgado" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+        <a href="https://www.instagram.com/mimu.studiocreativo/" target="_blank"><i class="fab fa-instagram"></i> Mimu Studio</a>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- CONTACTO -->
-    <section id="contacto" class="fade-in">
-      <div class="container contacto-content">
-        <h2>Contacto</h2>
-        <p>¿Quieres colaborar o hablar conmigo? ¡Escríbeme!</p>
+  <footer>
+    <p>&copy; 2026 Natalia Alcón Salgado</p>
+  </footer>
 
-        <div class="contacto-links">
-          <!-- EMAIL -->
-          <a
-            href="mailto:nata.alsal@gmail.com?subject=Contacto desde portafolio"
-            class="contacto-item">
-            <img src="img/email-svgrepo-com.png" alt="Email">
-            <span>nata.alsal@gmail.com</span>
-          </a>
-
-          <!-- GITHUB -->
-          <a href="https://github.com/tuusuario" target="_blank"
-            class="contacto-item">
-            <img src="img/github-icon.png" alt="GitHub">
-            <span>GitHub</span>
-          </a>
-
-          <!-- LINKEDIN -->
-          <a href="https://www.linkedin.com/in/tuusuario/" target="_blank"
-            class="contacto-item">
-            <img src="img/LI-Logo.png" alt="LinkedIn">
-            <span>LinkedIn</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!--FOOTER-->
-    <footer>
-      <div class="container footer-simple">
-        <p>&copy; 2025 Natalia Alcon Salgado. Todos los derechos reservados.</p>
-      </div>
-    </footer>
-
-    <!--SCRIP DE JS-->
-    <script src="script.js"></script>
-  </body>
+  <script src="script.js"></script>
+</body>
 </html>
